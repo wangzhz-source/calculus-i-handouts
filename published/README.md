@@ -15,5 +15,6 @@
 | 09 | [lecture09.pdf](lectures/lecture09.pdf) | 8 | 2026-11-21T15:14:53+08:00 |
 | 10 | [lecture10.pdf](lectures/lecture10.pdf) | 7 | 2026-11-26T13:46:34+08:00 |
 | 11 | [lecture11.pdf](lectures/lecture11.pdf) | 8 | 2026-12-03T12:44:19+08:00 |
+| 12 | [lecture12.pdf](lectures/lecture12.pdf) | 8 | 2026-12-10T12:06:25+08:00 |
 
 > 本文件由 `tools/release_next.py` 自动维护，请勿手工修改。

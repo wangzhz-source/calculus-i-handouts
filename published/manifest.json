@@ -89,6 +89,14 @@
       "bytes": 203772,
       "sha256": "5509c603415f146324192fa9e3c287b90687b23d6e0c03c954f1c66d2a2ef140",
       "released_at": "2026-12-03T12:44:19+08:00"
+    },
+    {
+      "number": 12,
+      "filename": "lecture12.pdf",
+      "pages": 8,
+      "bytes": 233657,
+      "sha256": "6082d7c09c6111394aa518962b2c600f15f97e0ed5e4fae1e7b4dfecd5d0a931",
+      "released_at": "2026-12-10T12:06:25+08:00"
     }
   ]
 }
