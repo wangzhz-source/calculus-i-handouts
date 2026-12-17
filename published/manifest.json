@@ -97,6 +97,14 @@
       "bytes": 233657,
       "sha256": "6082d7c09c6111394aa518962b2c600f15f97e0ed5e4fae1e7b4dfecd5d0a931",
       "released_at": "2026-12-10T12:06:25+08:00"
+    },
+    {
+      "number": 13,
+      "filename": "lecture13.pdf",
+      "pages": 7,
+      "bytes": 214407,
+      "sha256": "b590257e7b836ff5674d409abb4b405ebcad610085befd7ec07a7442dc708dfd",
+      "released_at": "2026-12-17T13:41:01+08:00"
     }
   ]
 }
